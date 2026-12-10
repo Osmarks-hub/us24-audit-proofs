@@ -1,0 +1,19 @@
+{
+ "continuity": "Day 2 must carry prev_pack_sha256 equal to previous_signer.last_pack_sha256; Day 1 is never re-signed or back-filled. Verifiers accept both keys for the packs each one signed.",
+ "new_signer": {
+  "first_pack_day": 2,
+  "public_key_hex": "027e990a4eb1a1b1f4629ca609054ba44fe2bea311b14a4ca3eb0a4ac55a88cd",
+  "public_key_id": "8cf859c8df648987"
+ },
+ "note": "The previous signing seed is not held anywhere the operator can read, so this manifest carries no signature from either key. Its integrity rests on this repository's git history and the OpenTimestamps stamp next to it; the first pack signed by the new key (Day 2) independently shows the new public_key_id.",
+ "previous_signer": {
+  "last_pack_day": 1,
+  "last_pack_sha256": "8f79f733482ad6fdb0a9a4b1a5f883c12e0fc7f5815bb24a414dddb049dd7554",
+  "last_pack_trading_date": "2026-12-09",
+  "public_key_hex": "02b123fd9291461e96efb91613150c0061f179101d733571ab344963f43162ca",
+  "public_key_id": "283e614c1243fed8"
+ },
+ "previous_signer_cosignature": null,
+ "rotated_at_utc": "2026-12-10T04:01:18Z",
+ "schema": "us24.key_rotation.v1"
+}
