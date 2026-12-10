@@ -1,0 +1,9 @@
+{
+ "day_n": 2,
+ "locked_at_utc": "2026-12-10T04:28:13Z",
+ "pack_sha256": "ece6c3cfbfa96a61dfa48057aee8b42a42a7d8f7f761d9057474c9a4d414d6c7",
+ "prev_pack_sha256": "8f79f733482ad6fdb0a9a4b1a5f883c12e0fc7f5815bb24a414dddb049dd7554",
+ "public_key_id": "8cf859c8df648987",
+ "signature_hex": "a2083a0129f1a6da3a039a2754e3aa7c928b074bf37b7a0aaf8e1f5d95f26c6afe9a42416dca41d081fbfbcc7ad1417fbf8284696426f7ba9312425641ab5801",
+ "trading_date": "2026-12-10"
+}
